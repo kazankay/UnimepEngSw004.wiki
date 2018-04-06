@@ -31,7 +31,6 @@ Para fazer a instalação, abra o executável como administrador e siga as instr
 
 ![instalacao02](https://user-images.githubusercontent.com/37197059/38397801-15b781fa-3916-11e8-959e-9ef0a71da8ef.png)
 
-
 ### 3 - Nesta parte da instalação e nos dada a opção de alterar o local da instalação por padrão sempre colocaremos em C:\Program Files\Java{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo instalada em sua máquina} (geralmente não precisamos setar este caminho ele e um caminho padrão) clique em próximo:
 
 ![instalacao03](https://user-images.githubusercontent.com/37197059/38397798-156df6d4-3916-11e8-837f-d9350859502f.png)
@@ -39,4 +38,44 @@ Para fazer a instalação, abra o executável como administrador e siga as instr
 ### 4 - Nesta parte você precisara aguardar o carregamento, java pode levar uma relevante quantidade de tempo para ser instalado quando a instalação for finalizada com sucesso aparecera a tela da imagem abaixo você pode simplesmente fechar esta tela:
 
 ![instalacao04](https://user-images.githubusercontent.com/37197059/38397799-15954982-3916-11e8-808b-2ada9fda153d.png)
+
+
+
+## Adicionando Java as variáveis de ambiente
+
+Ao termino desta configuração de variáveis 'path' seremos capazes de chamar comandos Java de qualquer parte do nosso disco.
+
+### 1º Passo - 
+
+Clique em "configurações avançadas do sistema":
+
+![S.O](https://user-images.githubusercontent.com/37197059/38397924-95ad95e8-3916-11e8-8285-b8f56e1103f7.png)
+
+### 2º Passo - 
+
+Na aba de avançado, clique em "`**Variáveis do Ambiente**`":
+![S.O2](https://user-images.githubusercontent.com/37197059/38397923-9589d400-3916-11e8-9e05-cb4eba4527aa.png)
+
+### 3º Passo - 
+
+Ao abrir a tela, Clique em "**`Novo...`**":
+
+![S.O3](https://user-images.githubusercontent.com/37197059/38397927-9617799a-3916-11e8-9ec4-a142eb96552f.png)
+                    
+Irá aparecer uma tela assim:
+
+![S.O3.2](https://user-images.githubusercontent.com/37197059/38397926-95f65c10-3916-11e8-9241-a5b6f20c2de2.png)
+
+Nesta tela: No campo "nome da variável" Iremos colocar "**JAVA_HOME**", no campo "valor da variável" você ira colocar o caminho da instalação do seu JDK (Obs: Geralmente o caminho da instalação será em C:\Program Files\Java{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo instalada em sua máquina}). Após nomeado a Variável e indicado o caminho aperte "**OK**".
+
+### 4º Passo - 
+
+Agora selecione a Variável `"Path"` e Clique em "**`Editar`**":
+
+![S.O4](https://user-images.githubusercontent.com/37197059/38397935-97b46e3e-3916-11e8-88f1-8e3506f126d4.png)
+
+5º Passo
+
+Percorra até o final do campo **Valor da Variável** e caso não haja um `  ;  ` Adicione o mesmo. E comece a digitar a partir dele: "**`%JAVA_HOME%\bin;%JAVA_HOME%\lib;`**"
+
 
