@@ -78,4 +78,8 @@ Agora selecione a Variável `"Path"` e Clique em "**`Editar`**":
 
 Percorra até o final do campo **Valor da Variável** e caso não haja um `  ;  ` Adicione o mesmo. E comece a digitar a partir dele: "**`%JAVA_HOME%\bin;%JAVA_HOME%\lib;`**"
 
+![S.O5](https://user-images.githubusercontent.com/37197059/38397938-982eb856-3916-11e8-9cca-a597b2ed5b30.png)
+
+Após feito este processo aperte "**OK**".
+
 
