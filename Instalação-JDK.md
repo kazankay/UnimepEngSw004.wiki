@@ -23,22 +23,22 @@ Não esqueça de colocar na opção _**"Accept License Agreement"**_.
 
 Para fazer a instalação, abra o executável como administrador e siga as instruções abaixo.
 
-### 1 - 
+### 1º Passo - 
 Apenas Next.
 
 ![Instalçao01](https://user-images.githubusercontent.com/37197059/38397797-150c2e4a-3916-11e8-86b3-4e8318fec129.png)
 
-### 2 - 
+### 2º Passo - 
 Então iram aparecer algumas features opcionais não iremos mexer em nenhuma delas pois queremos utilizar todos os recursos da ferramenta , clique em next:
 
 ![instalacao02](https://user-images.githubusercontent.com/37197059/38397801-15b781fa-3916-11e8-959e-9ef0a71da8ef.png)
 
-### 3 - 
+### 3º Passo - 
 Nesta parte da instalação e nos dada a opção de alterar o local da instalação por padrão sempre colocaremos em C:\Program Files\Java{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo instalada em sua máquina} (geralmente não precisamos setar este caminho ele e um caminho padrão) clique em próximo:
 
 ![instalacao03](https://user-images.githubusercontent.com/37197059/38397798-156df6d4-3916-11e8-837f-d9350859502f.png)
 
-### 4 -
+### 4º Passo -
  Nesta parte você precisara aguardar o carregamento, java pode levar uma relevante quantidade de tempo para ser instalado quando a instalação for finalizada com sucesso aparecera a tela da imagem abaixo você pode simplesmente fechar esta tela:
 
 ![instalacao04](https://user-images.githubusercontent.com/37197059/38397799-15954982-3916-11e8-808b-2ada9fda153d.png)
