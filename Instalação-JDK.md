@@ -80,6 +80,31 @@ Percorra até o final do campo **Valor da Variável** e caso não haja um `  ;  
 
 ![S.O5](https://user-images.githubusercontent.com/37197059/38397938-982eb856-3916-11e8-9cca-a597b2ed5b30.png)
 
-Após feito este processo aperte "**OK**".
+Após feito este processo vá apertando "**OK**" nas telas, até que apareça a tela do Sistema Operacional novamente.
+
+
+***
+
+
+## Realizando testes
+
+
+Vá no botão do Windows e na barra de pesquisa digite **cmd**, para abrir seu prompt de comando:
+
+![Teste01](https://user-images.githubusercontent.com/37197059/38397976-d81450d4-3916-11e8-83e3-d635318dadc5.png)
+
+Digite no CMD "javac - version" a seguinte mensagem devera ser exibida , " java version '{a versão do java que você instalou}' ".
+
+![teste02](https://user-images.githubusercontent.com/37197059/38397979-d87ad174-3916-11e8-840d-fa16a721754c.png)
+
+Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você instalou" Java(TM) SE Runtime Environment (build a versão que você instalou) Java HotSpot(TM) Client VM (build 25.numero da release-b01, mixed mode, sharing)":
+
+
+
+
+***
+> ## Caso você tenha tido sucesso até aqui parabéns o java foi instalado com sucesso em sua máquina.
+***
+
 
 
