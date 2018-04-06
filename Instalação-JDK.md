@@ -103,7 +103,7 @@ Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "j
 
 
 ***
-> ## Caso você tenha tido sucesso até aqui parabéns o java foi instalado com sucesso em sua máquina.
+## Caso você tenha tido sucesso até aqui parabéns o java foi instalado com sucesso em sua máquina.
 ***
 
 
