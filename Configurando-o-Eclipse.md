@@ -22,4 +22,11 @@ Ele vai buscar as versões Java instaladas no seu computador... como mostra a im
 
 ![JDK5](https://user-images.githubusercontent.com/37197104/38572055-6b9bb586-3cc8-11e8-9901-a7e2731c2e7a.png)
 
+*  4º Passo - Ele irá listar as versões instaladas no computador, escolha a de sua preferencia (recomendo a mais atualizada). Não esqueça de clicar no botão **`Apply`**. Após aplicar clique em **`Apply and Close`**.
 
+![JDK6](https://user-images.githubusercontent.com/37197104/38572057-6bbe648c-3cc8-11e8-80d9-a62f670d6913.png)
+
+
+# Configurando o Server Apacha TomCat
+
+***
