@@ -1,0 +1,1 @@
+**Todas informações deste wiki, foram retiradas em sala de aula, pode ser que algumas não estejam corretamente aplicadas ou não bem explicadas, caso precise de ajuda ou encontre algum, favor entrar em contato com os administradores do projeto.**
