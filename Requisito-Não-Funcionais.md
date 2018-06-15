@@ -1,0 +1,1 @@
+[Requisitos não funcionais](https://github.com/kazankay/UnimepEngSw004/issues/6)
